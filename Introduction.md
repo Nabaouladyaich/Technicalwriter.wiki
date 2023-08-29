@@ -1,1 +1,5 @@
-Welcome to the Technicalwriter wiki!
+Welcome to the Technical writing 
+
+# this is a fun course
+   Welcome to it 
+
