@@ -1,3 +1,2 @@
-Welcome to the Technicalwriter wiki!
-
-![](https://github.com/Nabaouladyaich/Technicalwriter/blob/main/artciel14-7-201513.jpg)
+| table of content  | functional documentation | task oriented || ------------- | ------------- | ------------- |
+|         link   |     link      |    link            |
