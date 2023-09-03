@@ -1,3 +1,3 @@
 | table of content  | functional documentation |task oriented |
 | ------------- | ------------- | ------------- |
-|       [table of content](#Table-of-Content)  |      [Functional-Documentation](#Functional-Documentation)    |   [Task Orinted](#Task-Oriented)          |
+|       [Table of content ](https://github.com/Nabaouladyaich/Technicalwriter/wiki/Task-Oriented)  |      [Functional-Documentation](#Functional-Documentation)    |   [Task Orinted](#Task-Oriented)          |
